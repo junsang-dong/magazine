@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Avada Magazine - Modern Blog Theme</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1>Avada <span>Magazine</span></h1>
+                </div>
+                <nav class="nav" id="nav">
+                    <ul class="nav-list">
+                        <li><a href="#" class="nav-link">Home <i class="fas fa-chevron-down"></i></a></li>
+                        <li><a href="#" class="nav-link">Categories <i class="fas fa-chevron-down"></i></a></li>
+                        <li><a href="#" class="nav-link">Post Styles <i class="fas fa-chevron-down"></i></a></li>
+                        <li><a href="#" class="nav-link">News Blog</a></li>
+                        <li><a href="#" class="nav-link">About</a></li>
+                        <li><a href="#" class="nav-link">Contact</a></li>
+                    </ul>
+                </nav>
+                <div class="header-actions">
+                    <button class="search-btn" id="search-btn">
+                        <i class="fas fa-search"></i>
+                    </button>
+                    <button class="menu-toggle" id="menu-toggle">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="search-overlay" id="search-overlay">
+        <div class="search-container">
+            <input type="text" class="search-input" placeholder="검색어를 입력하세요...">
+            <button class="search-close" id="search-close">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+    </div>
+
+    <main class="main">
+        <div class="container">
+            <div class="content-wrapper">
+                <section class="trending-section">
+                    <h2 class="section-title">What's Trending</h2>
+                    <div class="trending-grid">
+                        <article class="featured-card large">
+                            <div class="card-image">
+                                <img src="https://images.pexels.com/photos/912364/pexels-photo-912364.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Hot Air Ballooning">
+                                <div class="category-tag world">World</div>
+                            </div>
+                            <div class="card-content">
+                                <h3 class="card-title">Hot Air Ballooning As An Alternative Means Of Travel</h3>
+                                <p class="card-excerpt">Elementum nulla turpis cursus. Integer liberos kusto euismod aene pretium faucibus...</p>
+                                <div class="card-meta">
+                                    <span class="date">April 7, 2023</span>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="featured-card large">
+                            <div class="card-image">
+                                <img src="https://images.pexels.com/photos/177598/pexels-photo-177598.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Security">
+                                <div class="category-tag security">Security</div>
+                            </div>
+                            <div class="card-content">
+                                <h3 class="card-title">VPN Security & Its Role In The Future Of Data Encryption</h3>
+                                <p class="card-excerpt">Elementum nulla turpis cursus. Integer liberos kusto euismod aene pretium faucibus...</p>
+                                <div class="card-meta">
+                                    <span class="date">April 7, 2023</span>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </section>
+
+                <aside class="sidebar">
+                    <h2 class="section-title">Editor's Pick</h2>
+                    <div class="editor-picks">
+                        <article class="pick-card">
+                            <div class="pick-image">
+                                <img src="https://images.pexels.com/photos/3155666/pexels-photo-3155666.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Budget Travel">
+                            </div>
+                            <div class="pick-content">
+                                <h3 class="pick-title">Top 10 Destinations For Budget Travelers In 2023</h3>
+                                <div class="pick-tags">
+                                    <span class="tag">Budget</span>
+                                    <span class="tag">Destination</span>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="pick-card">
+                            <div class="pick-image">
+                                <img src="https://images.pexels.com/photos/1550337/pexels-photo-1550337.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Politics">
+                            </div>
+                            <div class="pick-content">
+                                <h3 class="pick-title">Exploring The Global Trends In Politics & Their Impact</h3>
+                                <div class="pick-tags">
+                                    <span class="tag">Global</span>
+                                    <span class="tag">Politics</span>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="pick-card">
+                            <div class="pick-image">
+                                <img src="https://images.pexels.com/photos/416978/pexels-photo-416978.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Alaska">
+                            </div>
+                            <div class="pick-content">
+                                <h3 class="pick-title">10 Things To Know About Your Alaskan Malamute</h3>
+                                <div class="pick-tags">
+                                    <span class="tag">Emergency</span>
+                                    <span class="tag">Help</span>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Avada Magazine</h3>
+                    <p>Modern magazine theme for WordPress with clean design and powerful features.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="#">World</a></li>
+                        <li><a href="#">Technology</a></li>
+                        <li><a href="#">Travel</a></li>
+                        <li><a href="#">Politics</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Avada Magazine. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
